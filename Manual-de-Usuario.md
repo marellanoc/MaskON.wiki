@@ -26,10 +26,6 @@ En el menu de **Configuraciones** usted podrá encontrar lo siguiente:
 
 ## Preview
 
-![](./1.png)
+![Inicio](https://drive.google.com/file/d/1nuzfvXg2tIzl14cC4r_P38848EkrSBaa/view?usp=sharing)
 
-![](./2.png)
-
-![](./3.png)
-
-![](./4.png)
+![Configuraciones](https://drive.google.com/file/d/1QAnnM5rh_NBCWOCM0OVpc5I8D6PcDYUY/view?usp=sharing)
