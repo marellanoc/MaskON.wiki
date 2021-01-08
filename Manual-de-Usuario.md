@@ -22,10 +22,10 @@ En el menu de **Configuraciones** usted podrá encontrar lo siguiente:
 
 ## Modelo de Navegación
 
-![](./ModeloDeNavegación.png)
+![ModeloNavegacion](https://github.com/matiascoar/MaskON/blob/main/user-guide/ModeloDeNavegación.png)
 
 ## Preview
 
-![Inicio](https://drive.google.com/file/d/1nuzfvXg2tIzl14cC4r_P38848EkrSBaa/view?usp=sharing)
+![Inicio](https://github.com/matiascoar/MaskON/blob/main/user-guide/Inicio.png)
 
-![Configuraciones](https://drive.google.com/file/d/1QAnnM5rh_NBCWOCM0OVpc5I8D6PcDYUY/view?usp=sharing)
+![Configuraciones](https://github.com/matiascoar/MaskON/blob/main/user-guide/Configuraciones.png)
